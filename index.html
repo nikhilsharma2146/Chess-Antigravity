@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Anti-Gravity Chess — a fully playable two-player chess game with a deep-space visual theme." />
+  <title>Anti-Gravity Chess</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="stars"></div>
+  <div id="app">
+    <div id="top-bar">
+      <div class="player-card" id="card-w">
+        <div class="player-label">PLAYER 1</div>
+        <div class="player-name name-w">♔ White</div>
+        <div class="captured-row" id="cap-w"></div>
+      </div>
+      <div id="status-bar">Loading...</div>
+      <div class="player-card" id="card-b">
+        <div class="player-label">PLAYER 2</div>
+        <div class="player-name name-b">♚ Black</div>
+        <div class="captured-row" id="cap-b"></div>
+      </div>
+    </div>
+
+    <div id="board-wrap">
+      <div id="board"></div>
+
+      <div id="promo-modal">
+        <h3>Choose Promotion Piece</h3>
+        <div class="promo-btns" id="promo-btns"></div>
+      </div>
+
+      <div id="gameover">
+        <div id="gameover-box">
+          <div id="go-title"></div>
+          <div id="go-sub"></div>
+          <button id="go-btn">Play Again</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="controls">
+      <button id="btn-undo">⟲ Undo</button>
+      <button id="btn-new">✦ New Game</button>
+    </div>
+
+    <div id="history-panel"></div>
+  </div>
+
+  <script src="chess.js"></script>
+</body>
+</html>

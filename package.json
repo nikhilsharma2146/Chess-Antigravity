@@ -1,0 +1,11 @@
+{
+  "name": "anti-gravity-chess",
+  "version": "1.0.0",
+  "description": "Anti-Gravity Chess — two-player chess with a deep-space visual theme",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {}
+}
